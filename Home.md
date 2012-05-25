@@ -1,0 +1,1 @@
+Welcome to the LinuxMint-13-User-Guide-zh wiki!
