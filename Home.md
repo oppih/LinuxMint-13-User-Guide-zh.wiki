@@ -1,4 +1,4 @@
-章节认领及进度表
+### 章节认领及进度表
 
 | 章节 | 翻译 | 状态/Deadline | 校对 | 状态/Deadline |
 | --- | ---- | ------------- | --- | ------------ |
@@ -8,11 +8,11 @@
 | [04-SoftwareManagement](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/04-SoftwareManagement.markdown) | （约3人） | ------------- | --- | ------------ |
 | [05-TipsAndTricks_Conclusion](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/05-TipsAndTricks_Conclusion.markdown) | （约1人） | ------------- | --- | ------------ |
 
-注意事项：
+#### 注意事项：
 
 - 对于内容很长的部分，“翻译”处可填写多人名字，参与翻译该章节的协作者协调具体分工。
 - 含图片部分请对照 PDF 进行翻译。
 
-FYI:
+#### FYI:
 - git - 简易指南：[http://rogerdudler.github.com/git-guide/index.zh.html](http://rogerdudler.github.com/git-guide/index.zh.html)
 - Markdown 语法说明：[http://wowubuntu.com/markdown/](http://wowubuntu.com/markdown/)
