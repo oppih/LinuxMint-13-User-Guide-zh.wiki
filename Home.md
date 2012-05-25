@@ -14,5 +14,5 @@
 - 含图片部分请对照 PDF 进行翻译。
 
 FYI:
-git - 简易指南：[http://rogerdudler.github.com/git-guide/index.zh.html](http://rogerdudler.github.com/git-guide/index.zh.html)
-Markdown 语法说明：[http://wowubuntu.com/markdown/](http://wowubuntu.com/markdown/)
+- git - 简易指南：[http://rogerdudler.github.com/git-guide/index.zh.html](http://rogerdudler.github.com/git-guide/index.zh.html)
+- Markdown 语法说明：[http://wowubuntu.com/markdown/](http://wowubuntu.com/markdown/)
