@@ -12,6 +12,7 @@
 
 - 对于内容很长的部分，“翻译”处可填写多人名字，参与翻译该章节的协作者协调具体分工。
 - 含图片部分请对照 PDF 进行翻译。
+- 翻译的内容请放在相应段落下方，用 HTML 注释标记 `<!-- 翻译结果 -->`，待校对后再删去英文。
 
 #### FYI:
 - git - 简易指南：[http://rogerdudler.github.com/git-guide/index.zh.html](http://rogerdudler.github.com/git-guide/index.zh.html)
