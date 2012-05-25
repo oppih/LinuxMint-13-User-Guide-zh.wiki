@@ -2,7 +2,7 @@
 
 | 章节 | 翻译 | 状态/Deadline | 校对 | 状态/Deadline |
 | --- | --- | ------------- | --- | ------------ |
-| 01-IntroductionToLinuxMint | --- | ------------- | --- | ------------ |
+| [01-IntroductionToLinuxMint](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/01-IntroductionToLinuxMint.markdown) | --- | ------------- | --- | ------------ |
 | 02-InstallationOfLinuxMint | --- | ------------- | --- | ------------ |
 | 03-IntroductionToTheLinuxMintDesktop | --- | ------------- | --- | ------------ |
 | 04-SoftwareManagement | --- | ------------- | --- | ------------ |
