@@ -2,7 +2,7 @@
 
 | 章节 | 翻译 | 状态/Deadline | 校对 | 状态/Deadline |
 | --- | ---- | ------------- | --- | ------------ |
-| [01-IntroductionToLinuxMint](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/01-IntroductionToLinuxMint.markdown) | （缘来是你） | ------------- | --- | ------------ |
+| [01-IntroductionToLinuxMint](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/01-IntroductionToLinuxMint.markdown) | （缘来是你） | ------翻译中------- | --- | ------------ |
 | [02-InstallationOfLinuxMint](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/02-InstallationOfLinuxMint.markdown) | （约2人） | ------------- | --- | ------------ |
 | [03-IntroductionToTheLinuxMintDesktop](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/03-IntroductionToTheLinuxMintDesktop.markdown) | （约2人） | ------------- | --- | ------------ |
 | [04-SoftwareManagement](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/04-SoftwareManagement.markdown) | （约3人） | ------------- | --- | ------------ |
