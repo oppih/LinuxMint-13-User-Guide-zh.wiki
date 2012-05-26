@@ -3,7 +3,7 @@
 | 章节 | 翻译(请标明Github ID) | 状态/Deadline | 校对(请标明Github ID) | 状态/Deadline |
 | --- | ---- | ------------- | --- | ------------ |
 | [01-IntroductionToLinuxMint](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/01-IntroductionToLinuxMint.markdown) | （缘来是你） | ------翻译中------- | --- | ------------ |
-| [02-InstallationOfLinuxMint](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/02-InstallationOfLinuxMint.markdown) | lazycat（还需1人） | working(至Boot the LiveDVD尾) | --- | ------------ |
+| [02-InstallationOfLinuxMint](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/02-InstallationOfLinuxMint.markdown) | lazycat（还需1人） | working(至Boot the LiveDVD尾)/预计一周 | --- | ------------ |
 | [03-IntroductionToTheLinuxMintDesktop](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/03-IntroductionToTheLinuxMintDesktop.markdown) | （约2人） | ------------- | --- | ------------ |
 | [04-SoftwareManagement](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/04-SoftwareManagement.markdown) | （约3人） | ------------- | --- | ------------ |
 | [05-TipsAndTricks_Conclusion](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/05-TipsAndTricks_Conclusion.markdown) | （约1人） | ------------- | --- | ------------ |
