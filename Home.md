@@ -6,7 +6,7 @@
 | [02-InstallationOfLinuxMint](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/02-InstallationOfLinuxMint.markdown) | lazycat（还需1人） | working(至Boot the LiveDVD尾)/预计一周 | --- | ------------ |
 | [03-IntroductionToTheLinuxMintDesktop](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/03-IntroductionToTheLinuxMintDesktop.markdown) | （约2人） | ------------- | --- | ------------ |
 | [04-SoftwareManagement](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/04-SoftwareManagement.markdown) | （约3人） | ------------- | --- | ------------ |
-| [05-TipsAndTricks_Conclusion](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/05-TipsAndTricks_Conclusion.markdown) | （约1人） | ------------- | --- | ------------ |
+| [05-TipsAndTricks_Conclusion](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/05-TipsAndTricks_Conclusion.markdown) | 小叶 | ------------- | --- | ------------ |
 
 #### 注意事项：
 
