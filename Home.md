@@ -5,7 +5,7 @@
 | [01-IntroductionToLinuxMint](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/01-IntroductionToLinuxMint.markdown) | [缘来是你](https://github.com/YuanJian) | ------翻译中------- | --- | ------------ |
 | [02-InstallationOfLinuxMint](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/02-InstallationOfLinuxMint.markdown) | [lazycat](https://github.com/lazycat)（还需1人） | working(至Boot the LiveDVD尾)/预计一周 | --- | ------------ |
 | [03-IntroductionToTheLinuxMintDesktop](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/03-IntroductionToTheLinuxMintDesktop.markdown) | [YaoYuan](https://github.com/xiaobb)（约1人） |  ------翻译中------- | --- | ------------ |
-| [04-SoftwareManagement](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/04-SoftwareManagement.markdown) | DuBin(https://github.com/dubin1989)（还需2人） | 正在翻译The Software Manager--Synaptic & APT（预计一周）----- | --- | ------------ |
+| [04-SoftwareManagement](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/04-SoftwareManagement.markdown) | [DuBin](https://github.com/dubin1989)（还需2人） | 正在翻译The Software Manager--Synaptic & APT（预计一周）----- | --- | ------------ |
 | [05-TipsAndTricks_Conclusion](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/05-TipsAndTricks_Conclusion.markdown) | [小叶](https://github.com/1and1get2) | ------------- | --- | ------------ |
 
 #### 注意事项：
