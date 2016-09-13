@@ -2,7 +2,7 @@
 
 | 章节 | 翻译(请标明Github ID) | 状态/Deadline | 校对(请标明Github ID) | 状态/Deadline |
 | --- | ---- | ------------- | --- | ------------ |
-| [01-IntroductionToLinuxMint](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/01-IntroductionToLinuxMint.markdown) | [缘来是你](https://github.com/YuanJian) | Done | [stevenGu](https://github.com/stevenGu) | Done |
+| [01-IntroductionToLinuxMint](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/01-IntroductionToLinuxMint.markdown) | [缘来是你](https://github.com/Attax) | Done | [stevenGu](https://github.com/stevenGu) | Done |
 | [02-InstallationOfLinuxMint](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/02-InstallationOfLinuxMint.markdown) | [lazycat](https://github.com/lazycat) / [nonoDevil](https://github.com/nonoDevil) | Done | --- | Done |
 | [03-IntroductionToTheLinuxMintDesktop](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/03-IntroductionToTheLinuxMintDesktop.markdown) | [YaoYuan](https://github.com/xiaobb)/[RSroad](https://github.com/RSroad) | Done | --- | Done |
 | [04-SoftwareManagement](https://github.com/oppih/LinuxMint-13-User-Guide-zh/blob/master/docs/04-SoftwareManagement.markdown) | [DuBin](https://github.com/db89) / [bocai](https://github.com/bocai) | Done | --- | Done |
